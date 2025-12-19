@@ -1,0 +1,19 @@
+# giang-sinh-bat-on
+initgit
+add
+README.mdgit
+commit
+-m
+first commit
+git
+branch
+-M
+maingit
+remote
+add
+origin
+https://github.com/nguyenhonglinh/giang-sinh-bat-on.gitgit
+push
+-u
+origin
+main
